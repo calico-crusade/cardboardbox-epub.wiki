@@ -48,11 +48,11 @@ await using (var epub = EpubBuilder.Create("This is my first book title", filePa
 
 	//Add some meta data
 	builder.Author("Cardboard")
-		   .Illustrator("Definitely not cardboard cause he sucks at drawing")
+	       .Illustrator("Definitely not cardboard cause he sucks at drawing")
 	       .Editor("Cardboard's Dog")
-		   .Translator("Google")
-		   .Language("troll-speak")
-		   .Date(DateTime.Now());
+	       .Translator("Google")
+	       .Language("troll-speak")
+	       .Date(DateTime.Now());
 }
 
 //At this point `filePath` contains the written epub file.
