@@ -8,6 +8,11 @@ You can install the nuget package using Visual Studio. It targets .net 6.0 to ta
 PM> Install-Package CardboardBox.Epub
 ```
 
+## Examples
+Here are a few projects that I've used `CardboardBox.Epub` in:
+* [cardboardbox-anime - NovelEpubService](https://github.com/calico-crusade/cardboardbox-anime/blob/main/src/CardboardBox.LightNovel.Core/NovelEpubService.cs)
+* [cardboardbox-anime - MangaEpubService](https://github.com/calico-crusade/cardboardbox-anime/blob/main/src/CardboardBox.Manga/MangaEpubService.cs)
+
 ## Usage
 Once the `CardboardBox.Epub` package is installed; you can start an epub generator using the `EpubBuilder` class:
 
